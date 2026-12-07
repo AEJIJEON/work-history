@@ -11,4 +11,3 @@
 ## 작업 기록
 
 - [Index 및 Chunk 조회 기능](./index-visualization.md)
-- [Multimodal Embedding 모델 전환](./embedding.md)

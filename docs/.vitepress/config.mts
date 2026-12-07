@@ -58,10 +58,6 @@ export default defineConfig({
                     {
                         "text": "Index 및 Chunk 조회 기능",
                         "link": "/projects/qurify/index-visualization"
-                    },
-                    {
-                        "text": "Multimodal Embedding 모델 전환",
-                        "link": "/projects/qurify/embedding"
                     }
                 ]
             }

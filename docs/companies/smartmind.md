@@ -19,4 +19,3 @@
 
 - [프로젝트 개요](/projects/qurify/index.md)
 - [Index 및 Chunk 조회 기능](/projects/qurify/index-visualization.md)
-- [Multimodal Embedding 모델 전환](/projects/qurify/embedding.md)
