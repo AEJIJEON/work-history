@@ -12,11 +12,6 @@
 - [현장 구축 전 데이터 흐름 검증](/projects/civil-complaints/validation.md)
 - [Docker 저장공간 장애 대응](/projects/civil-complaints/disk-incident.md)
 
-### Qurify
-
-- [프로젝트 개요](/projects/qurify/index.md)
-- [Index 및 Chunk 조회 기능](/projects/qurify/index-visualization.md)
-
 ## 아이스크림아트
 
 **Frontend Developer · 2023.11 ~ 2025.09**

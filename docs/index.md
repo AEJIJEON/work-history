@@ -15,7 +15,6 @@
 **Full-stack Developer · 2026.01 ~ 현재 (<MonthsSince from="2026-01" />)**
 
 - [AI 민원 시스템](/projects/civil-complaints/index.md)
-- [Qurify](/projects/qurify/index.md)
 
 ## 아이스크림아트
 

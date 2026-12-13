@@ -46,20 +46,6 @@ export default defineConfig({
                         "link": "/projects/civil-complaints/disk-incident"
                     }
                 ]
-            },
-            {
-                "text": "Qurify",
-                "collapsed": false,
-                "items": [
-                    {
-                        "text": "프로젝트 개요",
-                        "link": "/projects/qurify/"
-                    },
-                    {
-                        "text": "Index 및 Chunk 조회 기능",
-                        "link": "/projects/qurify/index-visualization"
-                    }
-                ]
             }
         ]
     },
